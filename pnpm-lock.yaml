@@ -4,13 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  json5: '>=2.2.3'
-  lodash: '>=4.17.21'
-  postcss: '>=8.4.31'
-  semver: '>=7.5.3'
-  yaml: '>=2.3.2'
-
 importers:
 
   .:
